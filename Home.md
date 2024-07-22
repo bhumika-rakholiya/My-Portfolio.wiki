@@ -11,9 +11,13 @@ Hi, I’m Bhumika Rakholiya, an Instrumentation Engineering graduate and Technic
 # Contact Me
 
 Location: Edison, New Jersey, USA
+
 Tel: +1-518-986-9497
+
 Email: bhumi.jdy@gmail.com
+
 LinkedIn: www.linkedin.com/in/bhumika-rakholiya
+
 Portfolio: https://bhumijdy.wixsite.com/bhumika
 
 
