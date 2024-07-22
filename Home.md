@@ -8,7 +8,7 @@ Hi, I’m Bhumika Rakholiya, an Instrumentation Engineering graduate and Technic
 
 
 
-# Contact Me
+# `Contact` Me
 
 Location: Edison, New Jersey, USA
 
