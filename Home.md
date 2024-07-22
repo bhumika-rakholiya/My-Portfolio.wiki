@@ -2,7 +2,7 @@
 
 Hi, I’m Bhumika Rakholiya, an Instrumentation Engineering graduate and Technical Writer by profession. This is my portfolio where I showcase my work samples and help you learn more about my expertise. 
 
-**Read More**
+**Read More** >>
 
 
 
